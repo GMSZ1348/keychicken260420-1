@@ -1,0 +1,10 @@
+﻿idf_component_register(
+    SRCS 
+        "hal_system.c"
+        "hal_gpio.c"
+        "hal_flash.c"
+    INCLUDE_DIRS 
+        "." 
+    REQUIRES 
+        osal
+)
